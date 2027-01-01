@@ -1,8 +1,16 @@
 [
   {
+    "video_id": "49tQU4oochw",
+    "channel": "PewDiePie",
+    "title": "Releasing My AI Model",
+    "url": "https://www.youtube.com/watch?v=49tQU4oochw",
+    "published": "2026-12-31T23:33:59+00:00",
+    "thumbnail": "https://i.ytimg.com/vi/49tQU4oochw/hqdefault.jpg"
+  },
+  {
     "video_id": "_lvztttSpS8",
     "channel": "Veritasium",
-    "title": "The Deadliest Radiation Problem No One Knows About",
+    "title": "Radon is a bigger problem than we thought",
     "url": "https://www.youtube.com/watch?v=_lvztttSpS8",
     "published": "2026-12-31T02:23:14+00:00",
     "thumbnail": "https://i.ytimg.com/vi/_lvztttSpS8/hqdefault.jpg"
@@ -18,7 +26,7 @@
   {
     "video_id": "oQ8UC3-3BKw",
     "channel": "Stand-up Maths",
-    "title": "The two puzzles nobody noticed were the same.",
+    "title": "A drunk bird can get lost forever. I checked with 300 resistors.",
     "url": "https://www.youtube.com/watch?v=oQ8UC3-3BKw",
     "published": "2026-12-30T01:13:13+00:00",
     "thumbnail": "https://i.ytimg.com/vi/oQ8UC3-3BKw/hqdefault.jpg"
@@ -984,14 +992,6 @@
     "thumbnail": "https://i.ytimg.com/vi/MkfHD2ShE5s/hqdefault.jpg"
   },
   {
-    "video_id": "aV4j5pXLP-I",
-    "channel": "PewDiePie",
-    "title": "I Trained My Own AI... It beat ChatGPT",
-    "url": "https://www.youtube.com/watch?v=aV4j5pXLP-I",
-    "published": "2026-02-27T08:53:18+00:00",
-    "thumbnail": "https://i.ytimg.com/vi/aV4j5pXLP-I/hqdefault.jpg"
-  },
-  {
     "video_id": "NfUGFB-oOoc",
     "channel": "GIFGAS",
     "title": "Lost in Kyiv",
@@ -1046,13 +1046,5 @@
     "url": "https://www.youtube.com/watch?v=XwBZx1cXEdM",
     "published": "2026-01-11T15:00:10+00:00",
     "thumbnail": "https://i.ytimg.com/vi/XwBZx1cXEdM/hqdefault.jpg"
-  },
-  {
-    "video_id": "JQB8aNKyeao",
-    "channel": "Stuff Made Here",
-    "title": "Making an autocorrect mini golf club (part 1)",
-    "url": "https://www.youtube.com/watch?v=JQB8aNKyeao",
-    "published": "2026-01-01T04:51:16+00:00",
-    "thumbnail": "https://i.ytimg.com/vi/JQB8aNKyeao/hqdefault.jpg"
   }
 ]
